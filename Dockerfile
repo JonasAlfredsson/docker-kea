@@ -4,7 +4,7 @@ ARG PG_INSTALL_VERSION=17
 #
 # Define the base OS image in a single place.
 #
-FROM debian:13.7-slim AS base
+FROM debian:13.8-slim AS base
 LABEL maintainer="Jonas Alfredsson <jonas.alfredsson@protonmail.com>"
 
 # In Debian the APT package installs the user "_kea", with uid 101 and gid 101,
