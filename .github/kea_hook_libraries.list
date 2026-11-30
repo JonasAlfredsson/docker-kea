@@ -1,5 +1,6 @@
 libddns_gss_tsig.so
 libdhcp_bootp.so
+libdhcp_cb_cmds.so
 libdhcp_class_cmds.so
 libdhcp_ddns_tuning.so
 libdhcp_flex_id.so
@@ -16,6 +17,7 @@ libdhcp_perfmon.so
 libdhcp_pgsql.so
 libdhcp_ping_check.so
 libdhcp_radius.so
+libdhcp_rbac.so
 libdhcp_run_script.so
 libdhcp_stat_cmds.so
 libdhcp_subnet_cmds.so

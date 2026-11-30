@@ -1,7 +1,7 @@
 # The Makefile will be the "source of truth" when it comes to which version of
 # Kea we are to build. Having it in a single place will make life easier for us
 # in the future.
-KEA_VERSION="3.3.3"
+KEA_VERSION="3.3.4"
 
 # These are the build functions, they will in turn call upon the Bash script
 # with the correct arguments.
@@ -69,7 +69,10 @@ hooks-alpine:
 
 .PHONY: release
 release:
-	./build_release.sh $(KEA_VERSION)
+	@start_time=$$(date +%Y-%m-%dT%H:%M:%S%z) && \
+	./build_release.sh $(KEA_VERSION) && \
+	printf 'Started build at: %s\nFinished build at: %s\n' \
+		"$$start_time" "$$(date +%Y-%m-%dT%H:%M:%S%z)"
 
 # After the dhcp4 target has been executed it is possible to call on this one
 # to start the local build. It has a super simple config which will most likely
