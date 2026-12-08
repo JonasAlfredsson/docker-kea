@@ -1,7 +1,7 @@
 #
 # Define the base OS image in a single place.
 #
-FROM alpine:3.24 AS base
+FROM alpine:3.25 AS base
 LABEL maintainer="Jonas Alfredsson <jonas.alfredsson@protonmail.com>"
 
 # In Alpine the APK package installs the user "kea", with uid 100 and gid 101,
